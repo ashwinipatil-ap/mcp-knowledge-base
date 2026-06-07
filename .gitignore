@@ -1,0 +1,83 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Build / packaging artifacts ----
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ---- Testing & coverage ----
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ---- Type checking & linting caches ----
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+# ---- Project-specific (kb_mcp) ----
+# The persisted vector index — regenerated from sample_docs/ on first run.
+.kb_index.json
+# Any local docs the user adds outside of sample_docs/
+private_docs/
+# Downloaded ML models / HuggingFace cache
+.cache/
+models/
+
+# ---- Environment & secrets ----
+# Never commit these. Use a .env.example template instead if you need one.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---- IDE / editor ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# ---- OS-generated files ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ---- Logs ----
+*.log
+logs/
